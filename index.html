@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free finance calculators — which one answers which question</title>
+<meta name="description" content="A short guide to free mortgage, PMI, refinance, auto loan and debt payoff calculators: what each one answers, what it does not, and the numbers to check before you trust the result.">
+<link rel="canonical" href="https://eunopapa.github.io/">
+<style>
+  :root { color-scheme: light dark; }
+  body { margin: 0; background: #f7f8fa; color: #1b2430; font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 56px 20px 80px; }
+  h1 { font-size: 2rem; line-height: 1.25; margin: 0 0 10px; }
+  .lead { color: #55606e; margin: 0 0 36px; }
+  h2 { font-size: 1.12rem; margin: 34px 0 6px; }
+  p { margin: 0 0 12px; }
+  ul { padding-left: 20px; margin: 0 0 14px; }
+  li { margin-bottom: 8px; }
+  a { color: #1c56d6; }
+  table { width: 100%; border-collapse: collapse; margin: 14px 0 22px; font-size: .95rem; }
+  th, td { text-align: left; padding: 9px 10px; border-bottom: 1px solid #e2e6eb; vertical-align: top; }
+  th { color: #55606e; font-weight: 600; }
+  .note { background: #fff; border: 1px solid #e2e6eb; border-radius: 10px; padding: 16px 18px; margin: 22px 0; font-size: .95rem; }
+  footer { margin-top: 36px; font-size: .92rem; color: #55606e; }
+  @media (prefers-color-scheme: dark) {
+    body { background: #11151b; color: #e5e8ec; }
+    .lead, th, footer { color: #98a3b0; }
+    .note { background: #171c24; border-color: #29313b; }
+    th, td { border-color: #29313b; }
+    a { color: #7fa8ff; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <h1>Free finance calculators — which one answers which question</h1>
+  <p class="lead">Most calculators fail quietly: the number looks right, but the assumption behind it is wrong. This page says what each calculator actually answers and the one input people get wrong.</p>
+
+  <h2>1. Mortgage payoff — "when does this loan end?"</h2>
+  <p>Answers the payoff date and the total interest, with or without extra principal each month. The input people get wrong is the extra payment itself: unless the lender marks it <em>principal only</em>, it is applied to the next scheduled payment instead and saves nothing.</p>
+  <p><a href="https://tools.newbizok.com/en/mortgage-payoff-calculator/">Mortgage payoff calculator</a> · <a href="https://newbizok-tools.netlify.app/">worked example with $200 extra</a></p>
+
+  <h2>2. PMI removal — "when can the insurance come off?"</h2>
+  <p>Private mortgage insurance usually ends automatically at 78% loan-to-value on the original amortization schedule, and can be requested at 80%. The trap is using the current home value: the automatic date uses the original purchase price and schedule, not a refinance appraisal.</p>
+  <p><a href="https://tools.newbizok.com/en/pmi-removal-calculator/">PMI removal calculator</a></p>
+
+  <h2>3. Refinance — "does the lower rate actually pay off?"</h2>
+  <p>Compares the current loan with a new one and shows the break-even month after closing costs. The number that decides it is how long you keep the loan: break-even at 26 months is irrelevant if you move in two years.</p>
+  <p><a href="https://tools.newbizok.com/en/refinance-calculator/">Refinance calculator</a></p>
+
+  <h2>4. Auto loan — "what does the dealer's rate cost me?"</h2>
+  <p>Shows monthly payment and total interest for a given price, down payment, rate and term. Compare the <em>total</em> across offers rather than the monthly figure, because stretching the term lowers the payment and raises the cost.</p>
+  <p><a href="https://tools.newbizok.com/en/auto-loan-calculator/">Auto loan calculator</a></p>
+
+  <h2>5. Debt payoff — "snowball or avalanche?"</h2>
+  <p>Runs both orders against the same monthly budget. Avalanche (highest rate first) always costs less in interest; snowball (smallest balance first) closes accounts sooner, which is what keeps some people paying. The calculator shows both so the choice is about behaviour, not arithmetic.</p>
+  <p><a href="https://tools.newbizok.com/en/debt-payoff-calculator/">Debt payoff calculator</a></p>
+
+  <div class="note">
+    <strong>Two checks before trusting any result:</strong>
+    <ul>
+      <li>Does the page send your numbers anywhere? These calculators run entirely in the browser — nothing is submitted to a server.</li>
+      <li>Does the lender charge a prepayment penalty or a minimum interest charge? Neither shows up in a standard amortization formula.</li>
+    </ul>
+  </div>
+
+  <h2>Korean-language calculators</h2>
+  <p>The same approach applied to Korean household money — salary take-home pay after the four insurances, housing benefit limits, retirement pay, subscription and phone plan comparisons.</p>
+  <p><a href="https://tools.newbizok.com/">tools.newbizok.com</a> · guides at <a href="https://newbizok.com/">newbizok.com</a></p>
+
+  <footer>
+    <p>Source code: <a href="https://github.com/eunopapa/newbizok-calculators">eunopapa/newbizok-calculators</a> (MIT). Built by Eunopapa.</p>
+  </footer>
+</main>
+</body>
+</html>
